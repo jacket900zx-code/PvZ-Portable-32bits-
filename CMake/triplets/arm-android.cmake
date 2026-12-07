@@ -1,3 +1,3 @@
-include("${VCPKG_ROOT_DIR}/triplets/armeabi-v7a-android.cmake")
+include("${VCPKG_ROOT_DIR}/triplets/arm-android.cmake")
 set(VCPKG_CMAKE_SYSTEM_VERSION 24)
 list(APPEND VCPKG_CMAKE_CONFIGURE_OPTIONS -DSDL_SYSTEM_ICONV=OFF)
