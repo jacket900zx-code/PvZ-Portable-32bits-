@@ -103,7 +103,7 @@ android {
                     if (vcpkgRoot) {
                         args.add("-DCMAKE_TOOLCHAIN_FILE=${vcpkgRoot}/scripts/buildsystems/vcpkg.cmake")
                         args.add("-DVCPKG_OVERLAY_TRIPLETS=${rootDir}/../CMake/triplets")
-                        args.add("-DVCPKG_TARGET_TRIPLET=armeabi-v7a-android")
+                        args.add("-DVCPKG_TARGET_TRIPLET=arm-android")
                         if (androidNdk) {
                             args.add("-DVCPKG_CHAINLOAD_TOOLCHAIN_FILE=${androidNdk}/build/cmake/android.toolchain.cmake")
                         } else {
